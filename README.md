@@ -31,6 +31,13 @@ runs with the repository mounted at `/bot` and the output at `/output`,
 which are its defaults when the environment variables are unset. It uses
 only the Node 22 standard library.
 
+## The four posts
+
+1. https://x.com/Ajit2027/status/2130288811288789064 — Wow Keywords, the App Store keyword tool with $26.8K in Stripe-verified revenue
+2. https://x.com/Ajit2027/status/2130288949432389865 — The Marketing Vault, a non-developer's AI marketing app doing about $12K a month
+3. https://x.com/Ajit2027/status/2130291324368879781 — Creator Hunter, the startup–influencer matcher built on a daily commute
+4. https://x.com/Ajit2027/status/2130289108463612032 — Subscribr, the AI YouTube scriptwriting tool clearing $30K a month
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
